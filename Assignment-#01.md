@@ -14,4 +14,6 @@ MBTI는 ISTJ이고 E처럼 보인다는 이야기도 종종 들어보았습니�
 
 이번 한 학기도 다같이 화이팅하면 좋겠습니다 :)
 
-![]("C:\Users\xhtlf\Desktop\KakaoTalk_20230905_181342733.jpg")
+![KakaoTalk_20230905_181342733](https://github.com/dohui1002/dohui/assets/144007594/e459595c-c955-4ee6-a8fb-0615661cbc7f)
+
+
