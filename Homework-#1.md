@@ -15,6 +15,8 @@
 3.네이버 블로그에서 저장한 1호선 노선도의 사진을 지오레퍼런싱합니다. GCP 포인트는 12개를 잡은 후 잔여픽셀 값이 큰 두개를 제외하여 결과를 도출합니다.
 
 ![image](https://github.com/dohui1002/dohui/assets/144007594/b71c7234-ffd6-4fba-b5b3-714c2320152d)
+![image](https://github.com/dohui1002/dohui/assets/144007594/a76a34a0-8046-496c-9eb6-58a044ec5080)
+
 ![image](https://github.com/dohui1002/dohui/assets/144007594/2998ec9d-a7fb-479c-9890-93200e71df68)
 
 이후 투명도를 조절하여 마무리합니다.
